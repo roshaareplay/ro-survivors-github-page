@@ -2171,7 +2171,8 @@
     "goblin_pit": "maps/goblin_pit/map.json",
     "gef_fild08": "maps/gef_fild08/map.json",
     "gef_fild09_sur": "maps/gef_fild09_sur/map.json",
-    "orc_village": "maps/orc_village/map.json"
+    "orc_village": "maps/orc_village/map.json",
+    "open_field": "maps/open_field/map.json"
   },
   "characters": {
     "bodies": {

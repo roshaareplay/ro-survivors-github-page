@@ -1,0 +1,46 @@
+{
+  "name": "open_field",
+  "models": "models.json",
+  "ambient": "ambient.json",
+  "collision": {
+    "file": "walk.bin",
+    "w": 340,
+    "h": 256
+  },
+  "altitude": {
+    "file": "altitude.bin",
+    "w": 340,
+    "h": 256
+  },
+  "width": 170,
+  "height": 128,
+  "lightmapCell": 6,
+  "atlas": "atlas.png",
+  "cells": "cells.bin",
+  "heights": "heights.bin",
+  "walls": "walls.bin",
+  "zoom": 10,
+  "shadow": "shadow.png",
+  "light": "light.png",
+  "minimap": "minimap.png",
+  "textures": [
+    "BACKSIDE.BMP",
+    "BACKSIDE.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\ud544\ub4dc-04.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\uc5b8\ub355-10.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\uc5b8\ub355-09.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\uc5b8\ub355-08.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\ud544\ub4dc-06.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\ud544\ub4dc-03.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\ud544\ub4dc-05.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\ud544\ub4dc-07.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\uc5b8\ub355-13.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\uc5b8\ub355-11.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\ud544\ub4dc-02.bmp",
+    "\ud544\ub4dc\ubc14\ub2e5\\\uac8c\ud39c\ud544\ub4dc-01.bmp"
+  ],
+  "center": [
+    0,
+    -210
+  ]
+}
