@@ -252,7 +252,8 @@
     "petite_acc": "sprites/petite_acc.json",
     "petite_pet": "sprites/petite_pet.json",
     "goblin_leader_pet": "sprites/goblin_leader_pet.json",
-    "orc_hero_pet": "sprites/orc_hero_pet.json"
+    "orc_hero_pet": "sprites/orc_hero_pet.json",
+    "baphomet_pet": "sprites/baphomet_pet.json"
   },
   "icons": {
     "job_knight": "icons/job_knight.png",
@@ -12480,6 +12481,17 @@
       "icon": "items/9149.png",
       "description": [
         "An egg in which an Orc Hero pet rests.",
+        "Can be hatched by using a Pet Incubator.",
+        "_______________________",
+        "Type: Monster Egg"
+      ]
+    },
+    "9150": {
+      "name": "Baphomet Egg",
+      "slots": 0,
+      "icon": "items/9150.png",
+      "description": [
+        "An egg in which a Baphomet pet rests.",
         "Can be hatched by using a Pet Incubator.",
         "_______________________",
         "Type: Monster Egg"
