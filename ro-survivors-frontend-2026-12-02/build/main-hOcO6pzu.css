@@ -24,3 +24,5 @@
   margin: 4px 0 0;
   padding-inline-start: 24px;
 }
+
+.ref-ores{grid-template-columns:1fr 1fr}.ref-ore{width:100%}/*ms10-grid*/
