@@ -5552,7 +5552,7 @@ function ms9Open(a){const c=st(a);if(!c)return;if(c.dev||Ah(c.id))return void qe
 
 const ms10={on:!1};
 const ms10Relics=[[1413,"weapon"],[1530,"weapon"],[2357,"armor"],[2410,"armor"],[2629,"acc"],[2630,"acc"]];
-const ms10Prices={weapon:120000,armor:80000,acc:80000};
+const ms10Prices={weapon:1,armor:1,acc:1};
 let ms10Tab="weapon";
 function ms10OreDesc(k){return k===Ut.enrichedOridecon?S("Refina armas sin romperlas: si falla, solo se gasta el mineral.","Refines weapons without breaking them: if it fails, only the ore is spent.","精煉武器用：失敗時只會消耗礦石，武器不會消失。","Refina armas sem quebrá-las: se falhar, só o minério é gasto.","武器の精錬用：失敗しても鉱石だけを消費し、武器は壊れません。"):k===Ut.enrichedElunium?S("Refina armaduras sin romperlas: si falla, solo se gasta el mineral.","Refines armor without breaking it: if it fails, only the ore is spent.","精煉防具用：失敗時只會消耗礦石，防具不會消失。","Refina armaduras sem quebrá-las: se falhar, só o minério é gasto.","防具の精錬用：失敗しても鉱石だけを消費し、防具は壊れません。"):null}
 function ms10Title(){return S("Comerciante de Relics","Relic Merchant","聖物商人","Mercador de Relics","レリック商人")}
